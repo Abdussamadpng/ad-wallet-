@@ -1,0 +1,1 @@
+Place manifest.webmanifest and icons in public/ when preparing the PWA build.
